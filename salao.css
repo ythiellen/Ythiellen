@@ -154,3 +154,88 @@ header{
 
   font-size: 1.0vw ;
 }
+
+/* Daqui para baixo é o uso de media query, que é responsável por otimizar a exibição para tamanhos de telas diferentes */
+
+/* Tela com largura de até 440 pixels (iphone 14/15/16/17/18 PRO MAX) quando o aparelho está na vertical / portrait */
+
+/* Não serão mudadas todas as características, somentes aquelas influenciadas pelo tamanho da tela */
+
+
+@media screen and (max-width: 440px) and (orientation: portrait) {
+
+  #menu_secundario{
+
+    flex-direction:column ;
+  }
+
+  #secao_1{
+
+    flex-direction:column-reverse ;
+    text-align: center;
+  }
+
+  #titulo_2{
+
+    font-size:5vw ;
+  }
+
+  #img1{
+
+    width:255px ;
+  }
+
+  #secao_2{
+
+    flex-direction:column-reverse ;
+    text-align: center;
+  }
+
+  #img2{
+
+    width:290px ;
+  }
+
+  #titulo_3{
+
+    font-size:5.1vw;
+  }
+
+  #secao_3_1{
+
+    flex-direction:column ;
+  }
+
+  #titulo_4{
+
+    font-size: 5.2vw;
+    margin-bottom: 20px;
+  }
+
+  #titulo_4_1, #titulo_4_2, #titulo_4_3{
+
+    font-size:5.3vw ;
+    margin-bottom:22px ;
+  }
+
+  #img3{
+
+    width:255px ;
+  }
+
+  #img4{
+
+    width:320px ;
+  }
+
+  #titulo_5, #titulo_6{
+
+    font-size: 5.4vw;
+  }
+
+  #p1, #p2, #p3, #p4, #p5, #p6, #p7{
+
+    font-size:4.0vw ;
+  }
+
+}
